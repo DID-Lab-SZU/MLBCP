@@ -29,10 +29,24 @@ python main.py -dataset frappe -model wukong -cuda 0
 ## Citation
 
 @inproceedings{wu2027mlbcp,
+
+
   author    = {Wu, Yuhao and Tang, Xing and Liu, Dugang and Zhao, Xiangyu and He, Xiuqiang and Ming, Zhong},
+
+
   title     = {{MLBCP}: Multi-Layer Bias Cascade Purification for Popularity Bias Mitigation in Large-Scale Recommendations},
+
+
   booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining},
+
+
   series    = {WSDM '27},
+
+
   year      = {2027},
+
+
   location  = {Hong Kong, China}
+
+
 }
